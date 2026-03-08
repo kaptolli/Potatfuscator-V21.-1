@@ -1,2 +1,2 @@
 # Potatfuscator-V21.-1
-My obfuscator
+My obfuscator for lua script
